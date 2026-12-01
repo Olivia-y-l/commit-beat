@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="606" viewBox="0 0 960 606" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d1015"/><stop offset="1" stop-color="#141a23"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f2b544" stop-opacity="0.14"/><stop offset="1" stop-color="#f2b544" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="606" fill="url(#bg)"/>
+<circle cx="840" cy="80" r="150" fill="url(#glow)"/>
+<g>
+  <rect x="32" y="26" width="896" height="508" rx="18" fill="#11161e" stroke="#242c38"/>
+  <rect x="32" y="26" width="896" height="44" rx="18" fill="#151b25"/>
+  <rect x="32" y="52" width="896" height="18" fill="#151b25"/>
+  <circle cx="60" cy="48" r="6" fill="#ff5f57"/><circle cx="80" cy="48" r="6" fill="#febc2e"/><circle cx="100" cy="48" r="6" fill="#28c840"/>
+  <text x="480" y="53" text-anchor="middle" fill="#6d7889" font-size="12">commit-beat — bash</text>
+</g>
+<text x="62" y="104" fill="#5fd0a8" font-size="14">$</text>
+<text x="80" y="104" fill="#d7dee9" font-size="14">node bin/commit-beat.js --since="1 year ago"</text>
+<text x="62" y="142" fill="#8b96a8" font-size="13">commit-beat · my-saas</text>
+<text x="62" y="164" fill="#5f6b7c" font-size="12">36 commits · 2026-10-29 → 2026-11-15 · 0:44 of music</text>
+<text x="62" y="186" fill="#b9c3d1" font-size="12">C4 A4 G5 E6 G5 G5 E6 G5 D5 C6 D5 D5 C6 D5 A4 G5 E6 G5 G5 E6 G5 E5 D6 E5 C5 A5 C5 D5 A5 G6 A5 C6 …</text>
+<text x="62" y="210" fill="#f2b544" font-size="12">wrote commit-beat.wav (3.7 MB) · C major pentatonic · 96 bpm</text>
+<line x1="74" y1="236" x2="886" y2="236" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="288" x2="886" y2="288" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="340" x2="886" y2="340" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="392" x2="886" y2="392" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="444" x2="886" y2="444" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="496" x2="886" y2="496" stroke="#1d2530" stroke-width="1"/>
+<line x1="74" y1="512" x2="886" y2="512" stroke="#2a3444"/>
+<text x="74" y="534" fill="#5f6b7c" font-size="10">0:00</text>
+<text x="886" y="534" fill="#5f6b7c" font-size="10" text-anchor="end">0:44</text>
+<text x="78" y="224" fill="#5f6b7c" font-size="10">big commits ↑</text>
+<g><rect x="79.8" y="476.1" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="83.3" y="468.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C4</text></g>
+<g><rect x="104.4" y="409.3" width="7.0" height="10" rx="5" fill="#c792ff" opacity="0.92"/><text x="107.9" y="401.3" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">A4</text></g>
+<g><rect x="129.0" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="132.5" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="153.7" y="268.1" width="7.3" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="157.3" y="260.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E6</text></g>
+<g><rect x="166.6" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="170.1" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="191.3" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="194.8" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="215.9" y="268.1" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="219.4" y="260.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E6</text></g>
+<g><rect x="240.5" y="335.0" width="7.5" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="244.2" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="267.0" y="372.1" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="270.5" y="364.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D5</text></g>
+<g><rect x="291.6" y="297.9" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="295.1" y="289.9" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C6</text></g>
+<g><rect x="316.2" y="372.1" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="319.7" y="364.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D5</text></g>
+<g><rect x="327.5" y="372.1" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="331.0" y="364.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D5</text></g>
+<g><rect x="352.6" y="297.9" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="356.1" y="289.9" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C6</text></g>
+<g><rect x="377.2" y="372.1" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="380.7" y="364.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D5</text></g>
+<g><rect x="401.8" y="409.3" width="7.0" height="10" rx="5" fill="#c792ff" opacity="0.92"/><text x="405.3" y="401.3" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">A4</text></g>
+<g><rect x="413.1" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="416.6" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="438.3" y="268.1" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="441.8" y="260.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E6</text></g>
+<g><rect x="462.9" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="466.4" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="487.5" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="491.0" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="512.2" y="268.1" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="515.7" y="260.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E6</text></g>
+<g><rect x="537.6" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="541.1" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="562.2" y="357.3" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="565.7" y="349.3" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E5</text></g>
+<g><rect x="573.5" y="283.0" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="577.0" y="275.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D6</text></g>
+<g><rect x="598.1" y="357.3" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="601.6" y="349.3" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E5</text></g>
+<g><rect x="623.7" y="387.0" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="627.2" y="379.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C5</text></g>
+<g><rect x="648.3" y="320.1" width="7.0" height="10" rx="5" fill="#c792ff" opacity="0.92"/><text x="651.8" y="312.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">A5</text></g>
+<g><rect x="659.6" y="387.0" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="663.1" y="379.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C5</text></g>
+<g><rect x="684.2" y="372.1" width="7.0" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="687.7" y="364.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D5</text></g>
+<g><rect x="710.0" y="320.1" width="7.0" height="10" rx="5" fill="#c792ff" opacity="0.92"/><text x="713.5" y="312.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">A5</text></g>
+<g><rect x="734.6" y="245.9" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="738.1" y="237.9" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G6</text></g>
+<g><rect x="759.2" y="320.1" width="7.0" height="10" rx="5" fill="#c792ff" opacity="0.92"/><text x="762.7" y="312.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">A5</text></g>
+<g><rect x="783.8" y="297.9" width="7.0" height="10" rx="5" fill="#f2b544" opacity="0.92"/><text x="787.3" y="289.9" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">C6</text></g>
+<g><rect x="809.8" y="268.1" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="813.3" y="260.1" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E6</text></g>
+<g><rect x="821.1" y="335.0" width="7.0" height="10" rx="5" fill="#f2795e" opacity="0.92"/><text x="824.6" y="327.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">G5</text></g>
+<g><rect x="845.7" y="357.3" width="7.0" height="10" rx="5" fill="#7aa7ff" opacity="0.92"/><text x="849.2" y="349.3" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">E5</text></g>
+<g><rect x="870.3" y="283.0" width="7.2" height="10" rx="5" fill="#5fd0a8" opacity="0.92"/><text x="873.9" y="275.0" fill="#8b96a8" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">D6</text></g>
+<g font-family="Segoe UI, PingFang SC, sans-serif">
+  <text x="62" y="562" fill="#7d8798" font-size="12">Every commit is a note. Additions set the pitch, deletions set the length,</text>
+  <text x="62" y="582" fill="#596475" font-size="12">real gaps between commits become rests.</text>
+  <text x="898" y="582" fill="#3d4757" font-size="12" text-anchor="end">zero dependencies · node 18+</text>
+</g>
+</svg>

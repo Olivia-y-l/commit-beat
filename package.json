@@ -1,0 +1,35 @@
+{
+  "name": "commit-beat",
+  "version": "0.1.0",
+  "description": "Turn your git history into music. Every commit becomes a note; no dependencies.",
+  "type": "module",
+  "bin": {
+    "commit-beat": "bin/commit-beat.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/commit-beat.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "git",
+    "music",
+    "sonification",
+    "wav",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Olivia-y-l/commit-beat.git"
+  },
+  "homepage": "https://github.com/Olivia-y-l/commit-beat#readme",
+  "license": "MIT"
+}
