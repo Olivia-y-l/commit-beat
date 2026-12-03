@@ -6,6 +6,10 @@ Every commit becomes a note. Bigger commits climb a pentatonic scale, deletions 
 
 ![commit-beat demo](docs/demo.svg)
 
+![commit-beat landing page](docs/landing.png)
+
+The visual landing page is `index.html`. It includes a real audio player and three WAV tracks generated from local repositories in `docs/tracks/`.
+
 No dependencies. No build step. Node 18+.
 
 ## Quick start

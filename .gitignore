@@ -1,5 +1,6 @@
 node_modules/
 *.wav
+!docs/tracks/*.wav
 *.mp3
 .DS_Store
 .env

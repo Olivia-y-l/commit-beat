@@ -6,6 +6,10 @@
 
 ![commit-beat 演示](docs/demo.svg)
 
+![commit-beat 展示页](docs/landing.png)
+
+完整展示页在 `index.html`，包含真实音频播放器和 `docs/tracks/` 里三首由本地仓库生成的 WAV。
+
 零依赖，无构建步骤，Node 18+。
 
 ## 快速开始
